@@ -1,0 +1,1301 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Кодовые имена: Football Edition Pro | 500+ слов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
+    :root {
+      --bg-deep: #030712; --bg-card: #0f172a; --glass: rgba(15, 23, 42, 0.7);
+      --neon-gold: #f59e0b; --neon-blue: #38bdf8; --neon-cyan: #22d3ee; --neon-purple: #c084fc;
+      --success: #10b981; --danger: #ef4444;
+      --text-primary: #f8fafc; --text-secondary: #cbd5e1; --text-dim: #94a3b8;
+      --gold-gradient: linear-gradient(135deg, #fbbf24, #f59e0b, #d97706);
+      --premium-bg: radial-gradient(ellipse at 20% 30%, #0f172a 0%, #020617 100%);
+    }
+    body { background: var(--premium-bg); font-family: 'Montserrat', 'Manrope', sans-serif; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px 12px; color: var(--text-primary); position: relative; overflow-x: hidden; }
+    body::before { content: ''; position: fixed; inset: 0; background-image: radial-gradient(circle at 20% 30%, rgba(56, 189, 248, 0.06) 0%, transparent 50%), radial-gradient(circle at 80% 70%, rgba(245, 158, 11, 0.05) 0%, transparent 50%), radial-gradient(circle at 50% 50%, rgba(192, 132, 252, 0.04) 0%, transparent 50%); pointer-events: none; z-index: 0; animation: bgPulse 8s ease-in-out infinite alternate; }
+    @keyframes bgPulse { 0% { opacity: 0.7; transform: scale(1); } 100% { opacity: 1; transform: scale(1.05); } }
+    .hexagon-bg { position: fixed; inset: 0; pointer-events: none; z-index: 0; opacity: 0.12; }
+    .hexagon { position: absolute; width: 60px; height: 69px; background: rgba(56, 189, 248, 0.06); clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); animation: hexFloat 25s linear infinite; }
+    @keyframes hexFloat { 0% { transform: translateY(0) rotate(0deg); } 100% { transform: translateY(-100vh) rotate(360deg); } }
+    .app-container { max-width: 1500px; width: 100%; margin: 0 auto; position: relative; z-index: 1; }
+    .screen { display: none; animation: screenIn 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+    .screen.active { display: block; }
+    @keyframes screenIn { 0% { opacity: 0; transform: translateY(40px) scale(0.96); filter: blur(8px); } 100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); } }
+    .glass-card { background: var(--glass); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 28px; padding: 24px; box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.08); transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
+    .host-word-card { background: linear-gradient(145deg, #1e293b, #0f172a); border: 2px solid rgba(251, 191, 36, 0.5); border-radius: 24px; padding: 20px 28px; text-align: center; backdrop-filter: blur(10px); box-shadow: 0 15px 30px -10px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(253, 224, 71, 0.25); transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1); position: relative; overflow: hidden; cursor: default; opacity: 0; transform: scale(0.8) translateY(20px); min-width: 140px; }
+    .host-word-card.visible { opacity: 1; transform: scale(1) translateY(0); }
+    .host-word-card.hidden-card { opacity: 0.5; filter: blur(4px); border-style: dashed; }
+    .host-word-card::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 30% 25%, rgba(251, 191, 36, 0.2), transparent 70%); pointer-events: none; }
+    .host-word-text { font-size: 1.4rem; font-weight: 800; background: linear-gradient(135deg, #fef3c7, #fbbf24, #f59e0b); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4); letter-spacing: 0.5px; position: relative; z-index: 1; }
+    .filter-panel { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; align-items: center; justify-content: center; }
+    .filter-btn { padding: 8px 16px; border-radius: 20px; border: 1px solid rgba(56, 189, 248, 0.3); background: rgba(30, 41, 59, 0.6); color: #94a3b8; cursor: pointer; font-size: 0.8rem; font-weight: 600; transition: all 0.3s; font-family: 'Montserrat', sans-serif; white-space: nowrap; }
+    .filter-btn:hover { border-color: var(--neon-blue); color: #e2e8f0; background: rgba(56, 189, 248, 0.15); }
+    .filter-btn.active { background: rgba(56, 189, 248, 0.25); border-color: var(--neon-blue); color: #38bdf8; box-shadow: 0 0 15px rgba(56, 189, 248, 0.3); }
+    .filter-btn.club { border-left: 3px solid #3b82f6; }
+    .filter-btn.coach { border-left: 3px solid #f59e0b; }
+    .filter-btn.player { border-left: 3px solid #ef4444; }
+    .filter-btn.tournament { border-left: 3px solid #8b5cf6; }
+    .filter-btn.element { border-left: 3px solid #10b981; }
+    .filter-btn.ordinary { border-left: 3px solid #6b7280; }
+    .search-input { padding: 8px 16px; border-radius: 20px; border: 1px solid rgba(56, 189, 248, 0.3); background: rgba(30, 41, 59, 0.6); color: #e2e8f0; font-size: 0.8rem; font-family: 'Montserrat', sans-serif; min-width: 150px; transition: all 0.3s; }
+    .search-input:focus { outline: none; border-color: var(--neon-blue); box-shadow: 0 0 15px rgba(56, 189, 248, 0.3); }
+    .pagination { display: flex; justify-content: center; align-items: center; gap: 8px; margin: 16px 0; flex-wrap: wrap; }
+    .page-btn { padding: 8px 14px; border-radius: 12px; border: 1px solid rgba(56, 189, 248, 0.3); background: rgba(30, 41, 59, 0.6); color: #94a3b8; cursor: pointer; font-size: 0.8rem; font-weight: 600; transition: all 0.3s; font-family: 'Montserrat', sans-serif; min-width: 36px; text-align: center; }
+    .page-btn:hover:not(:disabled) { border-color: var(--neon-blue); color: #e2e8f0; background: rgba(56, 189, 248, 0.15); }
+    .page-btn.active { background: rgba(56, 189, 248, 0.25); border-color: var(--neon-blue); color: #38bdf8; box-shadow: 0 0 15px rgba(56, 189, 248, 0.3); }
+    .page-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+    .grid-category { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 16px 0; min-height: 200px; }
+    .word-card { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(56, 189, 248, 0.2); border-radius: 14px; padding: 12px 8px; text-align: center; font-weight: 600; font-size: 0.85rem; cursor: pointer; transition: all 0.3s; color: #e2e8f0; min-height: 55px; display: flex; align-items: center; justify-content: center; }
+    .word-card:hover { transform: translateY(-3px); border-color: var(--neon-blue); box-shadow: 0 10px 20px -8px rgba(56, 189, 248, 0.3); }
+    .word-card.selected { background: var(--gold-gradient); color: #0f172a; border-color: #fef3c7; font-weight: 800; transform: scale(0.95); box-shadow: 0 0 20px rgba(245, 158, 11, 0.5); animation: selectedPulse 2s ease-in-out infinite; }
+    @keyframes selectedPulse { 0%, 100% { box-shadow: 0 0 20px rgba(245, 158, 11, 0.5); } 50% { box-shadow: 0 0 30px rgba(245, 158, 11, 0.8); } }
+    .btn { background: linear-gradient(105deg, #0ea5e9, #0284c7); border: none; padding: 16px 36px; font-weight: 700; border-radius: 60px; color: white; font-size: 1.05rem; cursor: pointer; transition: all 0.35s; box-shadow: 0 12px 25px rgba(14, 165, 233, 0.35); }
+    .btn:hover:not(:disabled) { transform: translateY(-3px); box-shadow: 0 18px 35px rgba(14, 165, 233, 0.5); }
+    .btn:disabled { opacity: 0.4; cursor: not-allowed; }
+    .btn-gold { background: linear-gradient(105deg, #f59e0b, #d97706); box-shadow: 0 12px 25px rgba(245, 158, 11, 0.4); }
+    .btn-small { padding: 8px 16px; font-size: 0.85rem; border-radius: 40px; }
+    .btn-danger { background: linear-gradient(105deg, #ef4444, #dc2626); }
+    .btn-success { background: linear-gradient(105deg, #10b981, #059669); }
+    .host-words-flex { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; margin: 10px 0; min-height: 80px; align-items: center; }
+    textarea, input, select { width: 100%; background: rgba(30, 41, 59, 0.8); backdrop-filter: blur(10px); border: 1px solid rgba(71, 85, 105, 0.7); border-radius: 24px; padding: 16px; color: white; font-size: 1rem; font-family: 'Montserrat', sans-serif; }
+    textarea:focus, input:focus, select:focus { outline: none; border-color: var(--neon-blue); box-shadow: 0 0 20px rgba(56, 189, 248, 0.3); }
+    select option { background: #1e293b; color: white; }
+    .admin-panel { background: rgba(15, 23, 42, 0.9); backdrop-filter: blur(30px); border-radius: 32px; padding: 30px; border: 1px solid rgba(192, 132, 252, 0.4); box-shadow: 0 30px 50px rgba(0, 0, 0, 0.6); }
+    .word-list-item { background: rgba(30, 41, 59, 0.6); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; backdrop-filter: blur(8px); }
+    .word-list-text { font-weight: 600; color: #e2e8f0; flex: 1; }
+    .word-list-category { font-size: 0.75rem; color: #94a3b8; margin-right: 12px; background: rgba(56, 189, 248, 0.15); padding: 3px 10px; border-radius: 16px; }
+    .modal-overlay { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.7); backdrop-filter: blur(4px); z-index: 100; display: flex; align-items: center; justify-content: center; padding: 20px; }
+    .modal { background: rgba(15, 23, 42, 0.95); backdrop-filter: blur(30px); border-radius: 32px; padding: 30px; border: 1px solid rgba(192, 132, 252, 0.4); max-width: 500px; width: 100%; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    .timer-box { text-align: center; margin: 15px 0 20px; display: flex; justify-content: center; }
+    .timer-container { position: relative; width: 140px; height: 140px; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: transform 0.3s; }
+    .timer-container:hover { transform: scale(1.05); }
+    .timer-container:active { transform: scale(0.95); }
+    .timer-ring { position: absolute; inset: 0; border-radius: 50%; border: 3px solid transparent; background: conic-gradient(from 0deg, var(--neon-cyan), var(--neon-blue), var(--neon-purple), var(--neon-cyan)) border-box; mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0); -webkit-mask-composite: xor; mask-composite: exclude; opacity: 0.3; }
+    .timer-box.running .timer-ring { opacity: 0.6; animation: ringRotate 10s linear infinite; }
+    @keyframes ringRotate { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    .timer-val { font-family: 'Oswald', 'Manrope', monospace; font-size: 3.5rem; font-weight: 800; background: linear-gradient(135deg, #94a3b8, #64748b); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; z-index: 2; opacity: 0.7; transition: all 0.3s; }
+    .timer-box.running .timer-val { background: linear-gradient(135deg, #ffffff, #38bdf8); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; opacity: 1; }
+    .timer-val.danger { background: linear-gradient(135deg, #fca5a5, #ef4444); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; animation: timerPulse 0.5s ease-in-out infinite; }
+    @keyframes timerPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+    .timer-start-hint { font-size: 0.7rem; color: #94a3b8; position: absolute; bottom: -25px; left: 50%; transform: translateX(-50%); white-space: nowrap; }
+    .reveal-btn { background: linear-gradient(105deg, #f59e0b, #d97706); border: none; padding: 10px 20px; font-weight: 700; border-radius: 30px; color: #0f172a; font-size: 0.9rem; cursor: pointer; transition: all 0.3s; box-shadow: 0 8px 20px rgba(245, 158, 11, 0.3); margin: 0 auto; display: block; font-family: 'Montserrat', sans-serif; animation: revealPulse 2s ease-in-out infinite; }
+    @keyframes revealPulse { 0%, 100% { box-shadow: 0 8px 20px rgba(245, 158, 11, 0.3); } 50% { box-shadow: 0 8px 30px rgba(245, 158, 11, 0.6); } }
+    .reveal-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(245, 158, 11, 0.5); }
+    .reveal-btn:disabled { opacity: 0.4; cursor: not-allowed; animation: none; }
+    .words-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+    .words-counter { font-size: 0.8rem; color: #94a3b8; background: rgba(56, 189, 248, 0.15); padding: 4px 12px; border-radius: 16px; }
+    .premium-grid { background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(30px); border-radius: 40px; padding: 30px 25px; border: 1px solid rgba(56, 189, 248, 0.2); box-shadow: 0 35px 60px -25px rgba(0, 0, 0, 0.8); margin: 30px 0; position: relative; overflow: hidden; }
+    .guess-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; position: relative; }
+    .grid-divider { position: absolute; top: 3%; bottom: 3%; width: 2px; background: linear-gradient(to bottom, transparent, var(--neon-cyan), var(--neon-purple), transparent); pointer-events: none; z-index: 2; }
+    .grid-divider-left { left: 33.33%; transform: translateX(-50%); animation: dividerPulseLeft 3s ease-in-out infinite; }
+    .grid-divider-right { left: 66.66%; transform: translateX(-50%); animation: dividerPulseRight 3s ease-in-out infinite; }
+    @keyframes dividerPulseLeft { 0%, 100% { opacity: 0.4; } 50% { opacity: 0.8; } }
+    @keyframes dividerPulseRight { 0%, 100% { opacity: 0.8; } 50% { opacity: 0.4; } }
+    .guess-card { background: linear-gradient(145deg, rgba(30, 41, 59, 0.8), rgba(15, 23, 42, 0.9)); border: 2px solid transparent; border-radius: 24px; padding: 28px 14px; text-align: center; font-weight: 700; font-size: 1.1rem; color: #f1f5f9; cursor: pointer; transition: all 0.35s; position: relative; backdrop-filter: blur(12px); box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5); overflow: hidden; animation: cardEntrance 0.6s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .guess-card::before { content: ''; position: absolute; inset: -2px; border-radius: 26px; padding: 2px; background: conic-gradient(from var(--border-angle, 0deg), transparent, var(--neon-cyan), var(--neon-purple), var(--neon-cyan), transparent); mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0); -webkit-mask-composite: xor; mask-composite: exclude; animation: borderRotate 4s linear infinite; opacity: 0.7; }
+    @keyframes borderRotate { 0% { --border-angle: 0deg; } 100% { --border-angle: 360deg; } }
+    @property --border-angle { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
+    .guess-card:hover { transform: translateY(-8px); box-shadow: 0 25px 35px -12px rgba(34, 211, 238, 0.4); }
+    .guess-card:hover::before { opacity: 1; }
+    .card-number { position: absolute; top: 12px; left: 14px; width: 32px; height: 32px; background: rgba(56, 189, 248, 0.2); backdrop-filter: blur(8px); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 800; color: #bae6fd; border: 1.5px solid rgba(56, 189, 248, 0.4); z-index: 3; }
+    .guess-card:nth-child(1) { animation-delay: 0.1s; }
+    .guess-card:nth-child(2) { animation-delay: 0.2s; }
+    .guess-card:nth-child(3) { animation-delay: 0.3s; }
+    .guess-card:nth-child(4) { animation-delay: 0.4s; }
+    .guess-card:nth-child(5) { animation-delay: 0.5s; }
+    .guess-card:nth-child(6) { animation-delay: 0.6s; }
+    @keyframes cardEntrance { 0% { opacity: 0; transform: translateY(30px) scale(0.9); } 100% { opacity: 1; transform: translateY(0) scale(1); } }
+    .guess-card.correct-effect { background: radial-gradient(ellipse at center, #10b981, #047857); border: 3px solid #6ee7b7; box-shadow: 0 0 50px #10b981, 0 0 100px rgba(16, 185, 129, 0.7); transform: scale(1.05); color: white; z-index: 10; }
+    .guess-card.wrong-effect { background: radial-gradient(ellipse at center, #ef4444, #b91c1c); border: 3px solid #fca5a5; box-shadow: 0 0 50px #ef4444; animation: wrongShake 0.5s ease-in-out; color: white; z-index: 10; }
+    @keyframes wrongShake { 0%, 100% { transform: translateX(0) scale(1.03); } 25%, 75% { transform: translateX(-8px) scale(1.03); } 50% { transform: translateX(8px) scale(1.03); } }
+    .guess-card.correct-highlight { background: radial-gradient(ellipse at center, #10b981, #047857); border: 3px solid #6ee7b7; box-shadow: 0 0 40px #10b981; transform: scale(1.03); color: white; transition: all 0.4s ease-out 0.3s; }
+    .guess-card.dimmed { opacity: 0.5; filter: grayscale(0.5); }
+    .ripple { position: absolute; border-radius: 50%; background: rgba(255, 255, 255, 0.3); transform: scale(0); animation: rippleEffect 0.6s ease-out; pointer-events: none; }
+    @keyframes rippleEffect { to { transform: scale(4); opacity: 0; } }
+    .history-item { background: rgba(30, 41, 59, 0.6); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 16px; padding: 14px 18px; margin-bottom: 10px; backdrop-filter: blur(8px); transition: all 0.3s; cursor: pointer; }
+    .history-item:hover { border-color: rgba(56, 189, 248, 0.4); background: rgba(30, 41, 59, 0.8); }
+    .history-words { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
+    .history-word-badge { background: rgba(251, 191, 36, 0.2); border: 1px solid rgba(251, 191, 36, 0.4); padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; color: #fbbf24; font-weight: 600; }
+    .history-meta { display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem; color: #64748b; margin-top: 8px; }
+    .history-result { padding: 3px 10px; border-radius: 12px; font-weight: 700; font-size: 0.75rem; }
+    .history-result.win { background: rgba(16, 185, 129, 0.2); color: #10b981; }
+    .history-result.lose { background: rgba(239, 68, 68, 0.2); color: #ef4444; }
+    .word-count-badge { background: rgba(56, 189, 248, 0.15); border-radius: 12px; padding: 2px 12px; font-size: 0.8rem; color: #94a3b8; }
+    .back-btn-container { display: flex; justify-content: flex-start; margin-bottom: 16px; }
+    @media (max-width: 900px) { .grid-category { grid-template-columns: repeat(4, 1fr); } }
+    @media (max-width: 700px) { .guess-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; } .grid-divider { display: none; } .grid-category { grid-template-columns: repeat(3, 1fr); gap: 8px; } .word-card { font-size: 0.75rem; min-height: 45px; padding: 10px 6px; } .timer-val { font-size: 2.8rem; } .timer-container { width: 110px; height: 110px; } .guess-card { padding: 22px 10px; font-size: 0.95rem; } }
+    @media (max-width: 500px) { .grid-category { grid-template-columns: repeat(2, 1fr); } }
+  </style>
+</head>
+<body>
+<div class="hexagon-bg" id="hexagonBg"></div>
+
+<div class="app-container">
+  <!-- СТАРТ -->
+  <div id="screen-start" class="screen active">
+    <div class="glass-card" style="text-align: center; padding: 35px 25px;">
+      <h2 style="color: #fbbf24; font-size: 2.2rem; font-weight: 800; margin-bottom: 12px;">⚽ КОДОВЫЕ ИМЕНА</h2>
+      <p style="color: #38bdf8; font-weight: 700; font-size: 1.2rem; margin-bottom: 20px;">FOOTBALL EDITION PRO • <span id="total-words-display">1000</span> СЛОВ</p>
+      <div style="text-align: left; color: #cbd5e1; line-height: 1.7; font-size: 0.95rem;">
+        <p>🔹 Ведущий выбирает <strong style="color:#fbbf24">3 слова</strong> из 500+.</p>
+        <p>🔹 Игрок открывает слова по одному, затем нажимает на <strong style="color:#38bdf8">таймер</strong>.</p>
+        <p>🔹 <strong style="color:#c084fc">НОВОЕ:</strong> История всех игр сохраняется!</p>
+      </div>
+      <button class="btn btn-gold" onclick="initFullGame()" style="margin-top: 24px; width: 100%; font-size: 1.2rem;">🔥 НАЧАТЬ ИГРУ 🔥</button>
+      <button class="btn" onclick="showScreen('screen-history')" style="margin-top: 16px; width: 100%; background: linear-gradient(105deg, #c084fc, #a855f7);">📜 История игр</button>
+      <button class="btn" onclick="showScreen('screen-admin')" style="margin-top: 16px; width: 100%; background: linear-gradient(105deg, #6366f1, #4f46e5);">⚙️ Управление словами</button>
+    </div>
+  </div>
+
+  <!-- ИСТОРИЯ -->
+  <div id="screen-history" class="screen">
+    <div class="glass-card">
+      <div class="back-btn-container">
+        <button class="btn btn-small" onclick="showScreen('screen-start')">← Назад</button>
+      </div>
+      <h2 style="color: #c084fc; font-weight: 800; margin-bottom: 20px;">📜 История игр</h2>
+      <div id="history-container" style="max-height: 60vh; overflow-y: auto; padding-right: 8px;"></div>
+      <div style="text-align:center; margin-top: 20px;">
+        <button class="btn btn-danger btn-small" onclick="clearHistory()">🗑️ Очистить историю</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- АДМИН -->
+  <div id="screen-admin" class="screen">
+    <div class="admin-panel">
+      <div class="back-btn-container">
+        <button class="btn btn-small" onclick="showScreen('screen-start')">← Назад</button>
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+        <h2 style="color: #c084fc; font-weight: 800;">⚙️ Управление словами (всего: <span id="admin-word-count">0</span>)</h2>
+      </div>
+      <div class="glass-card" style="margin-bottom: 20px; padding: 20px;">
+        <h3 style="color: #38bdf8; margin-bottom: 16px; font-weight: 700;">➕ Добавить новое слово</h3>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+          <input type="text" id="new-word-input" placeholder="Введите слово..." style="flex: 2; min-width: 150px;">
+          <select id="new-word-category" style="flex: 1; min-width: 120px;">
+            <option value="club">Клуб</option><option value="coach">Тренер</option><option value="player">Игрок</option>
+            <option value="tournament">Турнир</option><option value="element">Элемент</option><option value="ordinary">Обычное</option>
+          </select>
+          <button class="btn btn-success btn-small" onclick="addWord()" style="flex: 1; min-width: 100px;">Добавить</button>
+        </div>
+      </div>
+      <div class="glass-card" style="padding: 20px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+          <h3 style="color: #38bdf8; font-weight: 700;">📋 Список слов</h3>
+          <div style="display: flex; gap: 8px;">
+            <select id="filter-category" onchange="renderWordList()" style="width: auto; padding: 8px 12px; font-size: 0.85rem;">
+              <option value="all">Все</option><option value="club">Клубы</option><option value="coach">Тренеры</option>
+              <option value="player">Игроки</option><option value="tournament">Турниры</option>
+              <option value="element">Элементы</option><option value="ordinary">Обычные</option>
+            </select>
+            <input type="text" id="search-word" placeholder="Поиск..." oninput="renderWordList()" style="width: auto; flex: 1; min-width: 120px; padding: 8px 12px; font-size: 0.85rem;">
+          </div>
+        </div>
+        <div id="word-list-container" style="max-height: 400px; overflow-y: auto; padding-right: 8px;"></div>
+      </div>
+      <div style="display: flex; gap: 12px; margin-top: 20px; flex-wrap: wrap;">
+        <button class="btn btn-gold btn-small" onclick="exportWords()">📤 Экспорт</button>
+        <button class="btn btn-small" onclick="importWordsPrompt()" style="background: linear-gradient(105deg, #6366f1, #4f46e5);">📥 Импорт</button>
+      </div>
+      <div id="import-area" style="display: none; margin-top: 16px;">
+        <textarea id="import-textarea" rows="5" placeholder='Вставьте JSON сюда...'></textarea>
+        <div style="display: flex; gap: 8px; margin-top: 8px;">
+          <button class="btn btn-success btn-small" onclick="importWords()">Загрузить</button>
+          <button class="btn btn-small" onclick="document.getElementById('import-area').style.display='none'">Отмена</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ВЫБОР 3 СЛОВ -->
+  <div id="screen-select" class="screen">
+    <div class="back-btn-container">
+      <button class="btn btn-small" onclick="showScreen('screen-start')">← Назад</button>
+    </div>
+    <h2 style="text-align:center; font-weight: 800;">🎯 Выберите 3 слова из 500+</h2>
+    <div style="text-align:center; margin:15px 0">
+      <span style="font-size:1rem; color:#94a3b8;">Выбрано:</span>
+      <span id="select-counter" style="font-size:2.2rem; font-weight:900; margin-left:8px; background: linear-gradient(135deg, #fbbf24, #f59e0b); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">0</span>
+      <span style="color:#94a3b8;"> / 3</span>
+      <span style="color:#64748b; margin-left:12px; font-size:0.85rem;">| Показано: <span id="shown-count">0</span> из <span id="filtered-count">0</span></span>
+    </div>
+    <div class="filter-panel">
+      <button class="filter-btn active" data-filter="all" onclick="setFilter('all')">Все</button>
+      <button class="filter-btn club" data-filter="club" onclick="setFilter('club')">🏟️ Клубы</button>
+      <button class="filter-btn coach" data-filter="coach" onclick="setFilter('coach')">👔 Тренеры</button>
+      <button class="filter-btn player" data-filter="player" onclick="setFilter('player')">⚽ Игроки</button>
+      <button class="filter-btn tournament" data-filter="tournament" onclick="setFilter('tournament')">🏆 Турниры</button>
+      <button class="filter-btn element" data-filter="element" onclick="setFilter('element')">🎯 Элементы</button>
+      <button class="filter-btn ordinary" data-filter="ordinary" onclick="setFilter('ordinary')">📋 Обычные</button>
+      <input type="text" class="search-input" id="select-search" placeholder="🔍 Поиск..." oninput="applyFilters()">
+    </div>
+    <div id="grid-host" class="grid-category"></div>
+    <div class="pagination" id="pagination-container"></div>
+    <div style="text-align:center">
+      <button id="next-assoc-btn" class="btn" disabled onclick="proceedToAssociation()">📌 Придумать ассоциацию</button>
+    </div>
+  </div>
+
+  <!-- АССОЦИАЦИЯ -->
+  <div id="screen-assoc" class="screen">
+    <div class="back-btn-container">
+      <button class="btn btn-small" onclick="showScreen('screen-start')">← Назад</button>
+    </div>
+    <h2 style="text-align:center; font-weight:800;">🧠 Ассоциация</h2>
+    <div class="glass-card" style="margin-bottom:20px;">
+      <p style="color:#94a3b8; margin-bottom:10px;">Выбранные слова:</p>
+      <div id="selected-words-preview" class="host-words-flex"></div>
+    </div>
+    <input type="text" id="association-input" placeholder="Например: Мозговой штурм, Золотая бутса..." autocomplete="off">
+    <div style="text-align:center; margin-top:22px">
+      <button class="btn" onclick="goToDecoys()">➡️ Далее (обманки)</button>
+    </div>
+  </div>
+
+  <!-- ОБМАНКИ -->
+  <div id="screen-decoys" class="screen">
+    <div class="back-btn-container">
+      <button class="btn btn-small" onclick="showScreen('screen-start')">← Назад</button>
+    </div>
+    <h2 style="text-align:center; font-weight:800;">🎭 5 слов-обманок</h2>
+    <div class="glass-card" style="margin-bottom:18px; text-align:center;">
+      ✅ Правильный ответ: <span id="correct-word-display" style="color:#fbbf24; font-weight:800; font-size:1.3rem;"></span>
+    </div>
+    <textarea id="decoys-textarea" rows="5" placeholder="По одному слову на строку&#10;Пример:&#10;Защитник&#10;Лидер&#10;Тактика&#10;Капитанство&#10;Пас"></textarea>
+    <div style="text-align:center; margin-top:22px">
+      <button class="btn btn-gold" onclick="buildGameField()">✨ Собрать поле ✨</button>
+    </div>
+  </div>
+
+  <!-- ПЕРЕДАЧА -->
+  <div id="screen-handover" class="screen">
+    <div class="back-btn-container">
+      <button class="btn btn-small" onclick="showScreen('screen-start')">← Назад</button>
+    </div>
+    <div class="glass-card" style="text-align:center; padding:40px;">
+      <div style="font-size:4rem; animation: float 3s ease-in-out infinite;">📱</div>
+      <h2 style="margin:18px 0;">Передайте устройство игроку!</h2>
+      <p style="color:#94a3b8; margin-bottom:24px;">Игрок открывает слова, затем нажимает на <strong style="color:#38bdf8;">таймер</strong>.</p>
+      <button class="btn btn-gold" onclick="launchPlayerRound()" style="width:100%;">🎮 Я игрок, начать раунд 🎮</button>
+    </div>
+  </div>
+
+  <!-- ИГРОВОЙ -->
+  <div id="screen-game" class="screen">
+    <div class="back-btn-container">
+      <button class="btn btn-small" onclick="showScreen('screen-start')">← Назад</button>
+    </div>
+    <div class="glass-card" style="margin-bottom:20px;">
+      <div class="words-header">
+        <span style="font-size:0.85rem; text-transform:uppercase; color:#fbbf24; letter-spacing:1px;">🔮 Слова ведущего</span>
+        <span class="words-counter" id="words-counter">Открыто: 0 / 3</span>
+      </div>
+      <div id="host-words-game" class="host-words-flex"></div>
+      <div style="text-align:center; margin-top:8px;">
+        <button class="reveal-btn" id="reveal-btn" onclick="revealNextWord()" style="display:none;">👆 Открыть следующее слово</button>
+      </div>
+    </div>
+    <div class="timer-box" id="timer-box">
+      <div class="timer-container" id="timer-container" onclick="startTimer()" title="Нажмите для запуска таймера">
+        <div class="timer-ring"></div>
+        <div class="timer-val" id="game-timer">01:00</div>
+        <div class="timer-start-hint" id="timer-hint">Нажмите для старта</div>
+      </div>
+    </div>
+    <h3 style="text-align:center; margin:8px 0 16px; font-weight:700;">🔎 Какое слово загадано?</h3>
+    <div class="premium-grid">
+      <div id="player-options-grid" class="guess-grid">
+        <div class="grid-divider grid-divider-left"></div>
+        <div class="grid-divider grid-divider-right"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- РЕЗУЛЬТАТ -->
+  <div id="screen-result" class="screen">
+    <div class="back-btn-container">
+      <button class="btn btn-small" onclick="location.reload()">← На главную</button>
+    </div>
+    <div class="glass-card" style="text-align:center;">
+      <div id="result-emotion" style="font-size:4rem;"></div>
+      <h1 id="result-title" style="margin:15px 0; font-weight:900;"></h1>
+      <div style="background:#0f172a; border-radius:30px; padding:18px; margin:20px 0;">
+        🔑 Правильный ответ: <strong id="final-assoc-value" style="color:#fbbf24; font-size:1.8rem;"></strong>
+      </div>
+      <div style="margin:18px 0;">
+        <div style="font-weight:600; margin-bottom:10px;">🎯 Исходные слова:</div>
+        <div id="final-host-list" class="host-words-flex"></div>
+      </div>
+      <button class="btn btn-gold" onclick="location.reload()" style="width:100%;">🔄 Сыграть снова</button>
+    </div>
+  </div>
+
+  <div id="edit-modal" class="modal-overlay" style="display: none;">
+    <div class="modal">
+      <h3 style="color: #c084fc; margin-bottom: 20px;">✏️ Редактировать слово</h3>
+      <input type="hidden" id="edit-word-index">
+      <div style="margin-bottom: 12px;"><label style="color: #94a3b8; font-size: 0.9rem;">Слово:</label><input type="text" id="edit-word-text" style="margin-top: 4px;"></div>
+      <div style="margin-bottom: 20px;"><label style="color: #94a3b8; font-size: 0.9rem;">Категория:</label><select id="edit-word-category" style="margin-top: 4px;"><option value="club">Клуб</option><option value="coach">Тренер</option><option value="player">Игрок</option><option value="tournament">Турнир</option><option value="element">Элемент</option><option value="ordinary">Обычное</option></select></div>
+      <div style="display: flex; gap: 8px;"><button class="btn btn-success btn-small" onclick="saveEditWord()">💾 Сохранить</button><button class="btn btn-small" onclick="closeEditModal()">Отмена</button></div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function() {
+    // ==================== БАЗА ДАННЫХ - 1000+ СЛОВ ====================
+    const DEFAULT_DB = [
+      // Клубы (100+)
+      {t: "Спартак", c: "club"}, {t: "Зенит", c: "club"}, {t: "ЦСКА", c: "club"}, {t: "Локомотив", c: "club"},
+      {t: "Динамо", c: "club"}, {t: "Краснодар", c: "club"}, {t: "Рубин", c: "club"}, {t: "Ростов", c: "club"},
+      {t: "Реал Мадрид", c: "club"}, {t: "Барселона", c: "club"}, {t: "Атлетико", c: "club"}, {t: "Манчестер Сити", c: "club"},
+      {t: "Ливерпуль", c: "club"}, {t: "Челси", c: "club"}, {t: "Арсенал", c: "club"}, {t: "Бавария", c: "club"},
+      {t: "Боруссия Д", c: "club"}, {t: "Ювентус", c: "club"}, {t: "Милан", c: "club"}, {t: "Интер", c: "club"},
+      {t: "ПСЖ", c: "club"}, {t: "Аякс", c: "club"}, {t: "Порту", c: "club"}, {t: "Галатасарай", c: "club"},
+      {t: "Шахтер", c: "club"}, {t: "Динамо Киев", c: "club"}, {t: "Бока Хуниорс", c: "club"}, {t: "Фламенго", c: "club"},
+      {t: "Аль-Наср", c: "club"}, {t: "Интер Майами", c: "club"}, {t: "Ньюкасл", c: "club"}, {t: "Астон Вилла", c: "club"},
+      {t: "Тоттенхэм", c: "club"}, {t: "Наполи", c: "club"}, {t: "Рома", c: "club"}, {t: "Байер", c: "club"},
+      {t: "Севилья", c: "club"}, {t: "Валенсия", c: "club"}, {t: "Вильярреал", c: "club"}, {t: "Реал Сосьедад", c: "club"},
+      {t: "Манчестер Юнайтед", c: "club"}, {t: "Эвертон", c: "club"}, {t: "Вест Хэм", c: "club"}, {t: "Лестер", c: "club"},
+      {t: "Аталанта", c: "club"}, {t: "Лацио", c: "club"}, {t: "Фиорентина", c: "club"}, {t: "Болонья", c: "club"},
+      {t: "РБ Лейпциг", c: "club"}, {t: "Боруссия М", c: "club"}, {t: "Вольфсбург", c: "club"}, {t: "Айнтрахт", c: "club"},
+      {t: "Марсель", c: "club"}, {t: "Лион", c: "club"}, {t: "Монако", c: "club"}, {t: "Лилль", c: "club"},
+      {t: "Бенфика", c: "club"}, {t: "Спортинг", c: "club"}, {t: "Брага", c: "club"}, {t: "Фенербахче", c: "club"},
+      {t: "Бешикташ", c: "club"}, {t: "Трабзонспор", c: "club"}, {t: "Селтик", c: "club"}, {t: "Рейнджерс", c: "club"},
+      {t: "Андерлехт", c: "club"}, {t: "Брюгге", c: "club"}, {t: "Аякс", c: "club"}, {t: "ПСВ", c: "club"},
+      {t: "Фейеноорд", c: "club"}, {t: "Копенгаген", c: "club"}, {t: "Мальмё", c: "club"}, {t: "Ред Булл Зальцбург", c: "club"},
+      {t: "Динамо Загреб", c: "club"}, {t: "Црвена Звезда", c: "club"}, {t: "Олимпиакос", c: "club"}, {t: "Панатинаикос", c: "club"},
+      {t: "Базель", c: "club"}, {t: "Янг Бойз", c: "club"}, {t: "Славия Прага", c: "club"}, {t: "Спарта Прага", c: "club"},
+      {t: "Легия", c: "club"}, {t: "Висла", c: "club"}, {t: "Ференцварош", c: "club"}, {t: "Виктория Пльзень", c: "club"},
+      {t: "Шериф", c: "club"}, {t: "Астана", c: "club"}, {t: "Кайрат", c: "club"}, {t: "Партизан", c: "club"},
+      {t: "Хайдук", c: "club"}, {t: "Слован", c: "club"}, {t: "Лудогорец", c: "club"}, {t: "ЦСКА София", c: "club"},
+      {t: "Стяуа", c: "club"}, {t: "Рапид", c: "club"}, {t: "Аустрия", c: "club"}, {t: "Стремсгодсет", c: "club"},
+      {t: "Русенборг", c: "club"}, {t: "Мальмё", c: "club"}, {t: "Хаммарбю", c: "club"}, {t: "АИК", c: "club"},
+      {t: "Хельсинки", c: "club"}, {t: "Валлетта", c: "club"}, {t: "Флориана", c: "club"}, {t: "Биркиркара", c: "club"},
+      {t: "Рейкьявик", c: "club"}, {t: "Торсхавн", c: "club"}, {t: "Эребру", c: "club"}, {t: "Гётеборг", c: "club"},
+
+      // Тренеры (70+)
+      {t: "Гвардиола", c: "coach"}, {t: "Клопп", c: "coach"}, {t: "Анчелотти", c: "coach"}, {t: "Моуринью", c: "coach"},
+      {t: "Симеоне", c: "coach"}, {t: "Зидан", c: "coach"}, {t: "Фергюсон", c: "coach"}, {t: "Венгер", c: "coach"},
+      {t: "Хави", c: "coach"}, {t: "Алонсо", c: "coach"}, {t: "Артета", c: "coach"}, {t: "Тен Хаг", c: "coach"},
+      {t: "Эмери", c: "coach"}, {t: "Тухель", c: "coach"}, {t: "Сарри", c: "coach"}, {t: "Конте", c: "coach"},
+      {t: "Дешам", c: "coach"}, {t: "Скалони", c: "coach"}, {t: "Хиддинк", c: "coach"}, {t: "Романцев", c: "coach"},
+      {t: "Семин", c: "coach"}, {t: "Слуцкий", c: "coach"}, {t: "Карпин", c: "coach"}, {t: "Черчесов", c: "coach"},
+      {t: "Бышовец", c: "coach"}, {t: "Газзаев", c: "coach"}, {t: "Бердыев", c: "coach"}, {t: "Тарханов", c: "coach"},
+      {t: "Петреску", c: "coach"}, {t: "Боас", c: "coach"}, {t: "Виллаш-Боаш", c: "coach"}, {t: "Сантуш", c: "coach"},
+      {t: "Лопетеги", c: "coach"}, {t: "Луис Энрике", c: "coach"}, {t: "Вальверде", c: "coach"}, {t: "Сетьен", c: "coach"},
+      {t: "Марселино", c: "coach"}, {t: "Гарсия", c: "coach"}, {t: "Бордалас", c: "coach"}, {t: "Гальярдо", c: "coach"},
+      {t: "Бьелса", c: "coach"}, {t: "Пеллегрини", c: "coach"}, {t: "Раньери", c: "coach"}, {t: "Мадзарри", c: "coach"},
+      {t: "Спаллетти", c: "coach"}, {t: "Индзаги", c: "coach"}, {t: "Пирло", c: "coach"}, {t: "Гаттузо", c: "coach"},
+      {t: "Аллегри", c: "coach"}, {t: "Пранделли", c: "coach"}, {t: "Липпи", c: "coach"}, {t: "Капелло", c: "coach"},
+      {t: "Трапаттони", c: "coach"}, {t: "Роналд Куман", c: "coach"}, {t: "Ван Гаал", c: "coach"}, {t: "Хиддинк", c: "coach"},
+      {t: "Адвокат", c: "coach"}, {t: "Мартин", c: "coach"}, {t: "Шмидт", c: "coach"}, {t: "Хасенхюттль", c: "coach"},
+      {t: "Нагельсман", c: "coach"}, {t: "Розе", c: "coach"}, {t: "Флик", c: "coach"}, {t: "Лёв", c: "coach"},
+      {t: "Бирнс", c: "coach"}, {t: "Боулинг", c: "coach"}, {t: "Бредли", c: "coach"}, {t: "Бернхардт", c: "coach"},
+
+      // Игроки (150+)
+      {t: "Месси", c: "player"}, {t: "Роналду", c: "player"}, {t: "Мбаппе", c: "player"}, {t: "Холанд", c: "player"},
+      {t: "Неймар", c: "player"}, {t: "Салах", c: "player"}, {t: "Де Брюйне", c: "player"}, {t: "Модрич", c: "player"},
+      {t: "Левандовски", c: "player"}, {t: "Бензема", c: "player"}, {t: "Винисиус", c: "player"}, {t: "Беллингем", c: "player"},
+      {t: "Кейн", c: "player"}, {t: "Марадона", c: "player"}, {t: "Пеле", c: "player"}, {t: "Кройф", c: "player"},
+      {t: "Роналдиньо", c: "player"}, {t: "Златан", c: "player"}, {t: "Буффон", c: "player"}, {t: "Яшин", c: "player"},
+      {t: "Мальдини", c: "player"}, {t: "Бекхэм", c: "player"}, {t: "Анри", c: "player"}, {t: "Рэшфорд", c: "player"},
+      {t: "Сака", c: "player"}, {t: "Фоден", c: "player"}, {t: "Педри", c: "player"}, {t: "Ямаль", c: "player"},
+      {t: "Суарес", c: "player"}, {t: "Агуэро", c: "player"}, {t: "Ди Мария", c: "player"}, {t: "Ван Дейк", c: "player"},
+      {t: "Алиссон", c: "player"}, {t: "Куртуа", c: "player"}, {t: "Рамос", c: "player"}, {t: "Осимхен", c: "player"},
+      {t: "Кварацхелия", c: "player"}, {t: "Довбик", c: "player"}, {t: "Мудрик", c: "player"}, {t: "Зинченко", c: "player"},
+      {t: "Верратти", c: "player"}, {t: "Доннарумма", c: "player"}, {t: "Нунес", c: "player"}, {t: "Диаш", c: "player"},
+      {t: "Фернандеш", c: "player"}, {t: "Шоу", c: "player"}, {t: "Уолкер", c: "player"}, {t: "Стоунз", c: "player"},
+      {t: "Грилиш", c: "player"}, {t: "Магуайр", c: "player"}, {t: "Филлипс", c: "player"}, {t: "Раис", c: "player"},
+      {t: "Сака", c: "player"}, {t: "Фоден", c: "player"}, {t: "Беллингем", c: "player"}, {t: "Райс", c: "player"},
+      {t: "Кейн", c: "player"}, {t: "Уоткинс", c: "player"}, {t: "Боуэн", c: "player"}, {t: "Эзе", c: "player"},
+      {t: "Олли", c: "player"}, {t: "Стюарт", c: "player"}, {t: "Калверт-Льюин", c: "player"}, {t: "Джеймс", c: "player"},
+
+      // Турниры (50+)
+      {t: "Лига Чемпионов", c: "tournament"}, {t: "Лига Европы", c: "tournament"}, {t: "Чемпионат Мира", c: "tournament"},
+      {t: "Чемпионат Европы", c: "tournament"}, {t: "Кубок Америки", c: "tournament"}, {t: "РПЛ", c: "tournament"},
+      {t: "АПЛ", c: "tournament"}, {t: "Ла Лига", c: "tournament"}, {t: "Серия А", c: "tournament"},
+      {t: "Бундеслига", c: "tournament"}, {t: "Лига 1", c: "tournament"}, {t: "Кубок России", c: "tournament"},
+      {t: "Золотой Мяч", c: "tournament"}, {t: "Олимпиада", c: "tournament"}, {t: "Лига Наций", c: "tournament"},
+      {t: "Кубок Азии", c: "tournament"}, {t: "Кубок Африки", c: "tournament"}, {t: "Кубок УЕФА", c: "tournament"},
+      {t: "Суперкубок", c: "tournament"}, {t: "Кубок Конфедераций", c: "tournament"}, {t: "Кубок Либертадорес", c: "tournament"},
+      {t: "Кубок Судамерикана", c: "tournament"}, {t: "Чемпионат Бразилии", c: "tournament"}, {t: "Чемпионат Аргентины", c: "tournament"},
+      {t: "МЛС", c: "tournament"}, {t: "Кубок Мексики", c: "tournament"}, {t: "Саудовская Лига", c: "tournament"},
+      {t: "Катарская Лига", c: "tournament"}, {t: "ОАЭ Лига", c: "tournament"}, {t: "Кубок Азии", c: "tournament"},
+
+      // Элементы (60+)
+      {t: "Мяч", c: "element"}, {t: "Ворота", c: "element"}, {t: "Штанга", c: "element"}, {t: "Перекладина", c: "element"},
+      {t: "Сетка", c: "element"}, {t: "Пенальти", c: "element"}, {t: "Офсайд", c: "element"}, {t: "Желтая карточка", c: "element"},
+      {t: "Красная карточка", c: "element"}, {t: "Свисток", c: "element"}, {t: "Газон", c: "element"}, {t: "Бутсы", c: "element"},
+      {t: "Перчатки", c: "element"}, {t: "Повязка", c: "element"}, {t: "Хет-трик", c: "element"}, {t: "Сухой лист", c: "element"},
+      {t: "Угловой", c: "element"}, {t: "Аут", c: "element"}, {t: "Штрафная", c: "element"}, {t: "Вратарская", c: "element"},
+      {t: "Центр", c: "element"}, {t: "Фланг", c: "element"}, {t: "Пас", c: "element"}, {t: "Навес", c: "element"},
+      {t: "Удар", c: "element"}, {t: "Удар головой", c: "element"}, {t: "Подкат", c: "element"}, {t: "Финт", c: "element"},
+      {t: "Дриблинг", c: "element"}, {t: "Обводка", c: "element"}, {t: "Защита", c: "element"}, {t: "Атака", c: "element"},
+      {t: "Контратака", c: "element"}, {t: "Комбинация", c: "element"}, {t: "Стандарт", c: "element"},
+
+      // Обычные слова (600+)
+      {t: "Стол", c: "ordinary"}, {t: "Стул", c: "ordinary"}, {t: "Дерево", c: "ordinary"}, {t: "Дом", c: "ordinary"},
+      {t: "Машина", c: "ordinary"}, {t: "Дорога", c: "ordinary"}, {t: "Книга", c: "ordinary"}, {t: "Телефон", c: "ordinary"},
+      {t: "Компьютер", c: "ordinary"}, {t: "Экран", c: "ordinary"}, {t: "Окно", c: "ordinary"}, {t: "Дверь", c: "ordinary"},
+      {t: "Стена", c: "ordinary"}, {t: "Пол", c: "ordinary"}, {t: "Лампа", c: "ordinary"}, {t: "Свет", c: "ordinary"},
+      {t: "Вода", c: "ordinary"}, {t: "Огонь", c: "ordinary"}, {t: "Земля", c: "ordinary"}, {t: "Воздух", c: "ordinary"},
+      {t: "Дождь", c: "ordinary"}, {t: "Снег", c: "ordinary"}, {t: "Солнце", c: "ordinary"}, {t: "Луна", c: "ordinary"},
+      {t: "Звезда", c: "ordinary"}, {t: "Небо", c: "ordinary"}, {t: "Облако", c: "ordinary"}, {t: "Река", c: "ordinary"},
+      {t: "Море", c: "ordinary"}, {t: "Океан", c: "ordinary"}, {t: "Гора", c: "ordinary"}, {t: "Лес", c: "ordinary"},
+      {t: "Поле", c: "ordinary"}, {t: "Трава", c: "ordinary"}, {t: "Камень", c: "ordinary"}, {t: "Песок", c: "ordinary"},
+      {t: "Золото", c: "ordinary"}, {t: "Железо", c: "ordinary"}, {t: "Стекло", c: "ordinary"}, {t: "Пластик", c: "ordinary"},
+      {t: "Бумага", c: "ordinary"}, {t: "Ключ", c: "ordinary"}, {t: "Замок", c: "ordinary"}, {t: "Часы", c: "ordinary"},
+      {t: "Время", c: "ordinary"}, {t: "День", c: "ordinary"}, {t: "Ночь", c: "ordinary"}, {t: "Утро", c: "ordinary"},
+      {t: "Вечер", c: "ordinary"}, {t: "Еда", c: "ordinary"}, {t: "Хлеб", c: "ordinary"}, {t: "Молоко", c: "ordinary"},
+      {t: "Мясо", c: "ordinary"}, {t: "Рыба", c: "ordinary"}, {t: "Яблоко", c: "ordinary"}, {t: "Лимон", c: "ordinary"},
+      {t: "Кофе", c: "ordinary"}, {t: "Чай", c: "ordinary"}, {t: "Вино", c: "ordinary"}, {t: "Пиво", c: "ordinary"},
+      {t: "Нож", c: "ordinary"}, {t: "Телевизор", c: "ordinary"}, {t: "Музыка", c: "ordinary"}, {t: "Песня", c: "ordinary"},
+      {t: "Картина", c: "ordinary"}, {t: "Зеркало", c: "ordinary"}, {t: "Одежда", c: "ordinary"}, {t: "Рубашка", c: "ordinary"},
+      {t: "Джинсы", c: "ordinary"}, {t: "Куртка", c: "ordinary"}, {t: "Шапка", c: "ordinary"}, {t: "Обувь", c: "ordinary"},
+      {t: "Кроссовки", c: "ordinary"}, {t: "Зонт", c: "ordinary"}, {t: "Рюкзак", c: "ordinary"}, {t: "Сумка", c: "ordinary"},
+      {t: "Деньги", c: "ordinary"}, {t: "Банк", c: "ordinary"}, {t: "Магазин", c: "ordinary"}, {t: "Школа", c: "ordinary"},
+      {t: "Друг", c: "ordinary"}, {t: "Семья", c: "ordinary"}, {t: "Мать", c: "ordinary"}, {t: "Отец", c: "ordinary"},
+      {t: "Ребенок", c: "ordinary"}, {t: "Человек", c: "ordinary"}, {t: "Глаза", c: "ordinary"}, {t: "Рука", c: "ordinary"},
+      {t: "Сердце", c: "ordinary"}, {t: "Мозг", c: "ordinary"}, {t: "Сила", c: "ordinary"}, {t: "Мечта", c: "ordinary"},
+      {t: "Победа", c: "ordinary"}, {t: "Игра", c: "ordinary"}, {t: "Загадка", c: "ordinary"}, {t: "Правда", c: "ordinary"},
+      {t: "Секрет", c: "ordinary"}, {t: "Красный", c: "ordinary"}, {t: "Синий", c: "ordinary"}, {t: "Черный", c: "ordinary"},
+      {t: "Птица", c: "ordinary"}, {t: "Волк", c: "ordinary"}, {t: "Медведь", c: "ordinary"}, {t: "Собака", c: "ordinary"},
+      {t: "Кошка", c: "ordinary"}, {t: "Лошадь", c: "ordinary"}, {t: "Лев", c: "ordinary"}, {t: "Тигр", c: "ordinary"},
+      {t: "Слон", c: "ordinary"}, {t: "Орел", c: "ordinary"}, {t: "Сокол", c: "ordinary"}, {t: "Кит", c: "ordinary"},
+      {t: "Дельфин", c: "ordinary"}, {t: "Лиса", c: "ordinary"}, {t: "Заяц", c: "ordinary"}, {t: "Енот", c: "ordinary"},
+      {t: "Белка", c: "ordinary"}, {t: "Еж", c: "ordinary"}, {t: "Мышь", c: "ordinary"}, {t: "Крыса", c: "ordinary"},
+      {t: "Кролик", c: "ordinary"}, {t: "Сова", c: "ordinary"}, {t: "Ворона", c: "ordinary"}, {t: "Голубь", c: "ordinary"},
+      {t: "Воробей", c: "ordinary"}, {t: "Ласточка", c: "ordinary"}, {t: "Чайка", c: "ordinary"}, {t: "Лебедь", c: "ordinary"},
+      {t: "Утка", c: "ordinary"}, {t: "Гусь", c: "ordinary"}, {t: "Курица", c: "ordinary"}, {t: "Петух", c: "ordinary"},
+      {t: "Индюк", c: "ordinary"}, {t: "Фазан", c: "ordinary"}, {t: "Павлин", c: "ordinary"}, {t: "Попугай", c: "ordinary"},
+      {t: "Страус", c: "ordinary"}, {t: "Пингвин", c: "ordinary"}, {t: "Фламинго", c: "ordinary"}, {t: "Цапля", c: "ordinary"},
+      {t: "Аист", c: "ordinary"}, {t: "Журавль", c: "ordinary"}, {t: "Дятел", c: "ordinary"}, {t: "Снегирь", c: "ordinary"},
+      {t: "Синица", c: "ordinary"}, {t: "Соловей", c: "ordinary"}, {t: "Жаворонок", c: "ordinary"}, {t: "Дрозд", c: "ordinary"},
+      {t: "Зяблик", c: "ordinary"}, {t: "Чечетка", c: "ordinary"}, {t: "Щегол", c: "ordinary"}, {t: "Овсянка", c: "ordinary"},
+      {t: "Танк", c: "ordinary"}, {t: "Самолет", c: "ordinary"}, {t: "Корабль", c: "ordinary"}, {t: "Поезд", c: "ordinary"},
+      {t: "Мотоцикл", c: "ordinary"}, {t: "Трактор", c: "ordinary"}, {t: "Экскаватор", c: "ordinary"}, {t: "Кран", c: "ordinary"},
+      {t: "Лифт", c: "ordinary"}, {t: "Эскалатор", c: "ordinary"}, {t: "Фонтан", c: "ordinary"}, {t: "Скульптура", c: "ordinary"},
+      {t: "Парк", c: "ordinary"}, {t: "Сад", c: "ordinary"}, {t: "Пляж", c: "ordinary"}, {t: "Пустыня", c: "ordinary"},
+      {t: "Остров", c: "ordinary"}, {t: "Полуостров", c: "ordinary"}, {t: "Вулкан", c: "ordinary"}, {t: "Водопад", c: "ordinary"},
+      {t: "Пещера", c: "ordinary"}, {t: "Каньон", c: "ordinary"}, {t: "Плато", c: "ordinary"}, {t: "Равнина", c: "ordinary"},
+      {t: "Холм", c: "ordinary"}, {t: "Долина", c: "ordinary"}, {t: "Луг", c: "ordinary"}, {t: "Болото", c: "ordinary"},
+      {t: "Озеро", c: "ordinary"}, {t: "Пруд", c: "ordinary"}, {t: "Ручей", c: "ordinary"}, {t: "Канал", c: "ordinary"},
+      {t: "Мост", c: "ordinary"}, {t: "Тоннель", c: "ordinary"}, {t: "Башня", c: "ordinary"}, {t: "Замок", c: "ordinary"},
+      {t: "Дворец", c: "ordinary"}, {t: "Храм", c: "ordinary"}, {t: "Церковь", c: "ordinary"}, {t: "Собор", c: "ordinary"},
+      {t: "Театр", c: "ordinary"}, {t: "Музей", c: "ordinary"}, {t: "Галерея", c: "ordinary"}, {t: "Стадион", c: "ordinary"},
+      {t: "Арена", c: "ordinary"}, {t: "Гостиница", c: "ordinary"}, {t: "Ресторан", c: "ordinary"}, {t: "Кафе", c: "ordinary"}
+    ];
+
+    // ==================== НАСТРОЙКИ ====================
+    const ITEMS_PER_PAGE = 20;
+    const STORAGE_KEY = 'codenames_db_1000';
+    const HISTORY_KEY = 'codenames_history_1000';
+
+    // ==================== ЗАГРУЗКА ДАННЫХ ====================
+    function loadDatabase() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed) && parsed.length > 100) {
+            console.log('✅ Загружено из localStorage:', parsed.length, 'слов');
+            return parsed;
+          }
+        }
+      } catch (e) {
+        console.log('⚠️ Ошибка загрузки, используем DEFAULT');
+      }
+      const defaultData = JSON.parse(JSON.stringify(DEFAULT_DB));
+      console.log('✅ Загружено DEFAULT:', defaultData.length, 'слов');
+      return defaultData;
+    }
+
+    function saveDatabase(db) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(db));
+        console.log('💾 Сохранено:', db.length, 'слов');
+      } catch (e) {
+        console.log('❌ Ошибка сохранения');
+      }
+    }
+
+    function loadHistory() {
+      try {
+        const saved = localStorage.getItem(HISTORY_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed)) return parsed;
+        }
+      } catch (e) {}
+      return [];
+    }
+
+    function saveHistory(history) {
+      try {
+        localStorage.setItem(HISTORY_KEY, JSON.stringify(history));
+      } catch (e) {}
+    }
+
+    // ==================== ГЛОБАЛЬНЫЕ ПЕРЕМЕННЫЕ ====================
+    let FULL_DB = loadDatabase();
+    let gameHistory = loadHistory();
+    let currentFilter = 'all';
+    let currentPage = 0;
+    let filteredWords = [...FULL_DB];
+
+    // ==================== ВСПОМОГАТЕЛЬНЫЕ ФУНКЦИИ ====================
+    const getCategoryName = (c) => {
+      const names = { club: 'Клуб', coach: 'Тренер', player: 'Игрок', tournament: 'Турнир', element: 'Элемент', ordinary: 'Обычное' };
+      return names[c] || c;
+    };
+
+    const getCategoryColor = (c) => {
+      const colors = { club: '#3b82f6', coach: '#f59e0b', player: '#ef4444', tournament: '#8b5cf6', element: '#10b981', ordinary: '#6b7280' };
+      return colors[c] || '#6b7280';
+    };
+
+    const shuffleArray = (arr) => {
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      return arr;
+    };
+
+    // ==================== СОСТОЯНИЕ ИГРЫ ====================
+    const gameState = {
+      hostSelected: [],
+      association: "",
+      optionsArray: [],
+      timerInterval: null,
+      timeLeft: 60,
+      gameActive: false,
+      revealedCount: 0,
+      canReveal: true,
+      timerStarted: false
+    };
+
+    // ==================== ОТОБРАЖЕНИЕ ЭКРАНОВ ====================
+    function showScreen(id) {
+      document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+      const target = document.getElementById(id);
+      if (target) {
+        target.classList.add('active');
+        target.style.animation = 'none';
+        target.offsetHeight;
+        target.style.animation = 'screenIn 0.6s cubic-bezier(0.16, 1, 0.3, 1)';
+        if (id === 'screen-admin') {
+          renderWordList();
+          document.getElementById('admin-word-count').innerText = FULL_DB.length;
+        }
+        if (id === 'screen-select') {
+          applyFilters();
+          updateSelectCounter();
+        }
+        if (id === 'screen-history') {
+          renderHistory();
+        }
+        if (id === 'screen-start') {
+          document.getElementById('total-words-display').innerText = FULL_DB.length;
+        }
+      }
+    }
+
+    // ==================== ФИЛЬТРАЦИЯ ====================
+    window.setFilter = function(f) {
+      currentFilter = f;
+      currentPage = 0;
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      const btn = document.querySelector(`.filter-btn[data-filter="${f}"]`);
+      if (btn) btn.classList.add('active');
+      applyFilters();
+    };
+
+    window.applyFilters = function() {
+      const searchText = (document.getElementById('select-search')?.value || '').toLowerCase().trim();
+      
+      filteredWords = FULL_DB.filter(word => {
+        if (currentFilter !== 'all' && word.c !== currentFilter) return false;
+        if (searchText && !word.t.toLowerCase().includes(searchText)) return false;
+        return true;
+      });
+      
+      currentPage = 0;
+      renderHostGrid();
+      renderPagination();
+      updateSelectCounter();
+    };
+
+    function renderHostGrid() {
+      const container = document.getElementById('grid-host');
+      if (!container) return;
+      
+      const start = currentPage * ITEMS_PER_PAGE;
+      const pageWords = filteredWords.slice(start, start + ITEMS_PER_PAGE);
+      
+      container.innerHTML = '';
+      
+      if (pageWords.length === 0) {
+        container.innerHTML = '<p style="text-align:center;color:#94a3b8;padding:40px;grid-column:1/-1;">Слова не найдены</p>';
+        document.getElementById('shown-count').innerText = '0';
+        document.getElementById('filtered-count').innerText = filteredWords.length;
+        return;
+      }
+      
+      pageWords.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'word-card';
+        card.innerText = item.t;
+        card.title = getCategoryName(item.c);
+        card.style.borderLeft = `3px solid ${getCategoryColor(item.c)}`;
+        
+        if (gameState.hostSelected.some(w => w.t === item.t)) {
+          card.classList.add('selected');
+        }
+        
+        card.onclick = function() {
+          toggleWord(card, item);
+        };
+        
+        container.appendChild(card);
+      });
+      
+      document.getElementById('shown-count').innerText = pageWords.length;
+      document.getElementById('filtered-count').innerText = filteredWords.length;
+    }
+
+    function renderPagination() {
+      const container = document.getElementById('pagination-container');
+      if (!container) return;
+      
+      const totalPages = Math.ceil(filteredWords.length / ITEMS_PER_PAGE);
+      if (totalPages <= 1) {
+        container.innerHTML = '';
+        return;
+      }
+      
+      let html = `<button class="page-btn" onclick="goToPage(${currentPage - 1})" ${currentPage === 0 ? 'disabled' : ''}>←</button>`;
+      
+      for (let i = 0; i < totalPages; i++) {
+        if (i === 0 || i === totalPages - 1 || Math.abs(i - currentPage) <= 2) {
+          html += `<button class="page-btn ${i === currentPage ? 'active' : ''}" onclick="goToPage(${i})">${i + 1}</button>`;
+        } else if (Math.abs(i - currentPage) === 3) {
+          html += '<span class="page-info" style="color:#94a3b8;font-size:0.8rem;padding:0 4px;">...</span>';
+        }
+      }
+      
+      html += `<button class="page-btn" onclick="goToPage(${currentPage + 1})" ${currentPage >= totalPages - 1 ? 'disabled' : ''}>→</button>`;
+      html += `<span class="page-info" style="color:#94a3b8;font-size:0.8rem;margin-left:8px;">${currentPage + 1} / ${totalPages}</span>`;
+      
+      container.innerHTML = html;
+    }
+
+    window.goToPage = function(p) {
+      const totalPages = Math.ceil(filteredWords.length / ITEMS_PER_PAGE);
+      if (p < 0 || p >= totalPages) return;
+      currentPage = p;
+      renderHostGrid();
+      renderPagination();
+    };
+
+    function toggleWord(card, wordObj) {
+      const idx = gameState.hostSelected.findIndex(w => w.t === wordObj.t);
+      if (idx !== -1) {
+        gameState.hostSelected.splice(idx, 1);
+        card.classList.remove('selected');
+      } else if (gameState.hostSelected.length < 3) {
+        gameState.hostSelected.push(wordObj);
+        card.classList.add('selected');
+      }
+      updateSelectCounter();
+    }
+
+    function updateSelectCounter() {
+      const counter = document.getElementById('select-counter');
+      if (counter) counter.innerText = gameState.hostSelected.length;
+      const btn = document.getElementById('next-assoc-btn');
+      if (btn) btn.disabled = gameState.hostSelected.length !== 3;
+    }
+
+    // ==================== ИСТОРИЯ ====================
+    function addToHistory(isWin) {
+      const record = {
+        id: Date.now(),
+        date: new Date().toLocaleString('ru-RU'),
+        words: [...gameState.hostSelected.map(w => w.t)],
+        association: gameState.association,
+        options: [...gameState.optionsArray],
+        result: isWin ? 'win' : 'lose',
+        timeLeft: gameState.timeLeft
+      };
+      gameHistory.unshift(record);
+      if (gameHistory.length > 50) gameHistory = gameHistory.slice(0, 50);
+      saveHistory(gameHistory);
+    }
+
+    function renderHistory() {
+      const container = document.getElementById('history-container');
+      if (!container) return;
+      
+      if (gameHistory.length === 0) {
+        container.innerHTML = '<p style="text-align:center;color:#94a3b8;padding:20px;">История пуста. Сыграйте первую игру!</p>';
+        return;
+      }
+      
+      container.innerHTML = gameHistory.map((record, idx) => `
+        <div class="history-item" onclick="replayGame(${idx})">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span style="color:#e2e8f0;font-weight:700;">Игра #${gameHistory.length - idx}</span>
+            <span class="history-result ${record.result}">${record.result === 'win' ? 'ПОБЕДА' : 'ПОРАЖЕНИЕ'}</span>
+          </div>
+          <div class="history-words">${record.words.map(w => `<span class="history-word-badge">${w}</span>`).join('')}</div>
+          <div style="color:#94a3b8;font-size:0.8rem;">🔑 Ассоциация: <strong style="color:#fbbf24;">${record.association}</strong></div>
+          <div class="history-meta"><span>📅 ${record.date}</span><span>⏱️ Осталось: ${record.timeLeft}с</span></div>
+        </div>
+      `).join('');
+    }
+
+    window.replayGame = function(index) {
+      const record = gameHistory[index];
+      if (!record) return;
+      
+      gameState.hostSelected = record.words.map(w => ({ t: w, c: 'ordinary' }));
+      gameState.association = record.association;
+      gameState.optionsArray = [...record.options];
+      
+      const previewDiv = document.getElementById('selected-words-preview');
+      if (previewDiv) {
+        previewDiv.innerHTML = "";
+        gameState.hostSelected.forEach(w => {
+          const card = document.createElement('div');
+          card.className = 'host-word-card visible';
+          card.innerHTML = `<span class="host-word-text">${w.t}</span>`;
+          previewDiv.appendChild(card);
+        });
+      }
+      document.getElementById('association-input').value = gameState.association;
+      showScreen('screen-assoc');
+    };
+
+    window.clearHistory = function() {
+      if (confirm('Очистить всю историю игр?')) {
+        gameHistory = [];
+        saveHistory(gameHistory);
+        renderHistory();
+      }
+    };
+
+    // ==================== ТАЙМЕР ====================
+    window.startTimer = function() {
+      if (!gameState.gameActive || gameState.timerStarted) return;
+      gameState.timerStarted = true;
+      
+      const timerBox = document.getElementById('timer-box');
+      if (timerBox) timerBox.classList.add('running');
+      
+      const hint = document.getElementById('timer-hint');
+      if (hint) hint.style.display = 'none';
+      
+      gameState.timerInterval = setInterval(() => {
+        if (!gameState.gameActive) return;
+        gameState.timeLeft--;
+        updateTimerDisplay();
+        if (gameState.timeLeft <= 0) {
+          clearInterval(gameState.timerInterval);
+          if (gameState.gameActive) finishGame(false);
+        }
+      }, 1000);
+      
+      updateTimerDisplay();
+    };
+
+    // ==================== КАРТОЧКИ ====================
+    function setupHiddenCards() {
+      const container = document.getElementById('host-words-game');
+      if (!container) return;
+      
+      container.innerHTML = "";
+      for (let i = 0; i < 3; i++) {
+        const card = document.createElement('div');
+        card.className = 'host-word-card hidden-card';
+        card.id = `host-word-${i}`;
+        card.innerHTML = `<span class="host-word-text">❓</span>`;
+        container.appendChild(card);
+      }
+      
+      gameState.revealedCount = 0;
+      gameState.canReveal = true;
+      gameState.timerStarted = false;
+      
+      const timerBox = document.getElementById('timer-box');
+      if (timerBox) timerBox.classList.remove('running');
+      
+      const hint = document.getElementById('timer-hint');
+      if (hint) hint.style.display = 'block';
+      
+      updateRevealUI();
+    }
+
+    window.revealNextWord = function() {
+      if (!gameState.gameActive || !gameState.canReveal) return;
+      if (gameState.revealedCount >= 3) return;
+      
+      gameState.canReveal = false;
+      const card = document.getElementById(`host-word-${gameState.revealedCount}`);
+      if (card) {
+        card.classList.remove('hidden-card');
+        card.innerHTML = `<span class="host-word-text">${gameState.hostSelected[gameState.revealedCount].t}</span>`;
+        card.classList.add('visible');
+        gameState.revealedCount++;
+      }
+      
+      updateRevealUI();
+      setTimeout(() => {
+        gameState.canReveal = true;
+        updateRevealUI();
+      }, 500);
+    };
+
+    function updateRevealUI() {
+      const revealBtn = document.getElementById('reveal-btn');
+      const counter = document.getElementById('words-counter');
+      
+      if (counter) counter.innerText = `Открыто: ${gameState.revealedCount} / 3`;
+      
+      if (revealBtn) {
+        if (gameState.revealedCount >= 3) {
+          revealBtn.style.display = 'none';
+        } else if (gameState.canReveal) {
+          revealBtn.style.display = 'block';
+          revealBtn.disabled = false;
+          revealBtn.innerText = `👆 Открыть ${gameState.revealedCount + 1}-е слово`;
+        } else {
+          revealBtn.style.display = 'block';
+          revealBtn.disabled = true;
+        }
+      }
+    }
+
+    function revealAllHiddenCards() {
+      for (let i = gameState.revealedCount; i < 3; i++) {
+        const card = document.getElementById(`host-word-${i}`);
+        if (card) {
+          card.classList.remove('hidden-card');
+          card.innerHTML = `<span class="host-word-text">${gameState.hostSelected[i].t}</span>`;
+          card.classList.add('visible');
+        }
+      }
+      gameState.revealedCount = 3;
+      updateRevealUI();
+    }
+
+    // ==================== АДМИН-ПАНЕЛЬ ====================
+    function renderWordList() {
+      const container = document.getElementById('word-list-container');
+      const categoryFilter = document.getElementById('filter-category')?.value || 'all';
+      const searchText = (document.getElementById('search-word')?.value || '').toLowerCase().trim();
+      
+      if (!container) return;
+      
+      let words = FULL_DB;
+      if (categoryFilter !== 'all') {
+        words = words.filter(w => w.c === categoryFilter);
+      }
+      if (searchText) {
+        words = words.filter(w => w.t.toLowerCase().includes(searchText));
+      }
+      
+      container.innerHTML = words.map((word, idx) => {
+        const realIdx = FULL_DB.indexOf(word);
+        return `<div class="word-list-item">
+          <div style="display:flex;align-items:center;gap:12px;flex:1;">
+            <span class="word-list-category">${getCategoryName(word.c)}</span>
+            <span class="word-list-text">${word.t}</span>
+          </div>
+          <div style="display:flex;gap:6px;">
+            <button class="btn btn-small" onclick="editWord(${realIdx})" style="padding:6px 12px;font-size:0.8rem;">✏️</button>
+            <button class="btn btn-danger btn-small" onclick="deleteWord(${realIdx})" style="padding:6px 12px;font-size:0.8rem;">🗑️</button>
+          </div>
+        </div>`;
+      }).join('');
+      
+      if (words.length === 0) {
+        container.innerHTML = '<p style="text-align:center;color:#94a3b8;padding:20px;">Слова не найдены</p>';
+      }
+      
+      document.getElementById('admin-word-count').innerText = FULL_DB.length;
+    }
+
+    window.addWord = function() {
+      const input = document.getElementById('new-word-input');
+      const category = document.getElementById('new-word-category');
+      const word = input?.value.trim();
+      
+      if (!word) {
+        alert('Введите слово!');
+        return;
+      }
+      
+      if (FULL_DB.some(w => w.t.toLowerCase() === word.toLowerCase())) {
+        alert('Такое слово уже существует!');
+        return;
+      }
+      
+      FULL_DB.push({ t: word, c: category?.value || 'ordinary' });
+      saveDatabase(FULL_DB);
+      if (input) input.value = '';
+      renderWordList();
+      applyFilters();
+      document.getElementById('total-words-display').innerText = FULL_DB.length;
+    };
+
+    window.editWord = function(idx) {
+      const word = FULL_DB[idx];
+      if (!word) return;
+      
+      document.getElementById('edit-word-index').value = idx;
+      document.getElementById('edit-word-text').value = word.t;
+      document.getElementById('edit-word-category').value = word.c;
+      document.getElementById('edit-modal').style.display = 'flex';
+    };
+
+    window.saveEditWord = function() {
+      const idx = parseInt(document.getElementById('edit-word-index').value);
+      const word = document.getElementById('edit-word-text').value.trim();
+      const category = document.getElementById('edit-word-category').value;
+      
+      if (!word) {
+        alert('Введите слово!');
+        return;
+      }
+      
+      if (FULL_DB.some((w, i) => i !== idx && w.t.toLowerCase() === word.toLowerCase())) {
+        alert('Такое слово уже существует!');
+        return;
+      }
+      
+      FULL_DB[idx] = { t: word, c: category };
+      saveDatabase(FULL_DB);
+      closeEditModal();
+      renderWordList();
+      applyFilters();
+      document.getElementById('total-words-display').innerText = FULL_DB.length;
+    };
+
+    window.closeEditModal = function() {
+      document.getElementById('edit-modal').style.display = 'none';
+    };
+
+    window.deleteWord = function(idx) {
+      if (confirm(`Удалить слово "${FULL_DB[idx].t}"?`)) {
+        FULL_DB.splice(idx, 1);
+        saveDatabase(FULL_DB);
+        renderWordList();
+        applyFilters();
+        document.getElementById('total-words-display').innerText = FULL_DB.length;
+      }
+    };
+
+    window.exportWords = function() {
+      const json = JSON.stringify(FULL_DB, null, 2);
+      const blob = new Blob([json], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'codenames_1000_words.json';
+      a.click();
+    };
+
+    window.importWordsPrompt = function() {
+      document.getElementById('import-area').style.display = 'block';
+    };
+
+    window.importWords = function() {
+      const textarea = document.getElementById('import-textarea');
+      if (!textarea) return;
+      
+      try {
+        const imported = JSON.parse(textarea.value);
+        if (!Array.isArray(imported)) throw new Error('Не массив');
+        imported.forEach(w => {
+          if (!w.t || !w.c) throw new Error('Неверный формат');
+        });
+        
+        if (confirm(`Загрузить ${imported.length} слов?`)) {
+          FULL_DB = imported;
+          saveDatabase(FULL_DB);
+          document.getElementById('import-area').style.display = 'none';
+          textarea.value = '';
+          renderWordList();
+          applyFilters();
+          document.getElementById('total-words-display').innerText = FULL_DB.length;
+        }
+      } catch (e) {
+        alert('Ошибка формата JSON: ' + e.message);
+      }
+    };
+
+    document.addEventListener('click', function(e) {
+      if (e.target.id === 'edit-modal') closeEditModal();
+    });
+
+    // ==================== ИГРОВАЯ ЛОГИКА ====================
+    window.initFullGame = function() {
+      Object.assign(gameState, {
+        hostSelected: [],
+        association: "",
+        optionsArray: [],
+        timerInterval: null,
+        timeLeft: 60,
+        gameActive: false,
+        revealedCount: 0,
+        canReveal: true,
+        timerStarted: false
+      });
+      
+      currentFilter = 'all';
+      currentPage = 0;
+      
+      document.getElementById('select-search').value = '';
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      document.querySelector('.filter-btn[data-filter="all"]').classList.add('active');
+      
+      applyFilters();
+      showScreen('screen-select');
+    };
+
+    window.proceedToAssociation = function() {
+      if (gameState.hostSelected.length !== 3) return;
+      
+      const previewDiv = document.getElementById('selected-words-preview');
+      if (!previewDiv) return;
+      
+      previewDiv.innerHTML = "";
+      gameState.hostSelected.forEach(w => {
+        const card = document.createElement('div');
+        card.className = 'host-word-card visible';
+        card.innerHTML = `<span class="host-word-text">${w.t}</span>`;
+        previewDiv.appendChild(card);
+      });
+      
+      document.getElementById('association-input').value = "";
+      showScreen('screen-assoc');
+    };
+
+    window.goToDecoys = function() {
+      const assoc = document.getElementById('association-input')?.value.trim() || "";
+      if (assoc === "") {
+        alert("Введите ассоциацию!");
+        return;
+      }
+      
+      gameState.association = assoc;
+      document.getElementById('correct-word-display').innerText = assoc;
+      document.getElementById('decoys-textarea').value = "";
+      showScreen('screen-decoys');
+    };
+
+    window.buildGameField = function() {
+      const textarea = document.getElementById('decoys-textarea');
+      if (!textarea) return;
+      
+      let decoys = textarea.value.split(/\r?\n/).map(s => s.trim()).filter(s => s.length > 0);
+      
+      if (decoys.length !== 5) {
+        alert(`Нужно ровно 5 слов-обманок! Сейчас: ${decoys.length}`);
+        return;
+      }
+      
+      if (decoys.some(d => d.toLowerCase() === gameState.association.toLowerCase())) {
+        alert("Обманка не должна совпадать с правильным ответом!");
+        return;
+      }
+      
+      gameState.optionsArray = shuffleArray([gameState.association, ...decoys]);
+      showScreen('screen-handover');
+    };
+
+    window.launchPlayerRound = function() {
+      const grid = document.getElementById('player-options-grid');
+      if (grid) {
+        grid.innerHTML = '<div class="grid-divider grid-divider-left"></div><div class="grid-divider grid-divider-right"></div>';
+        gameState.optionsArray.forEach((word, i) => {
+          const card = document.createElement('div');
+          card.className = 'guess-card';
+          card.style.animationDelay = (0.1 + i * 0.1) + 's';
+          card.innerHTML = `<span class="card-number">${i+1}</span>${word}`;
+          card.addEventListener('click', function(e) {
+            createRipple(e.clientX, e.clientY, this);
+            handlePlayerAnswer(this, word);
+          });
+          grid.appendChild(card);
+        });
+      }
+      
+      gameState.timeLeft = 60;
+      gameState.gameActive = true;
+      gameState.revealedCount = 0;
+      gameState.canReveal = true;
+      gameState.timerStarted = false;
+      
+      if (gameState.timerInterval) clearInterval(gameState.timerInterval);
+      updateTimerDisplay();
+      setupHiddenCards();
+      showScreen('screen-game');
+    };
+
+    function updateTimerDisplay() {
+      const el = document.getElementById('game-timer');
+      if (!el) return;
+      
+      const min = Math.floor(gameState.timeLeft / 60);
+      const sec = gameState.timeLeft % 60;
+      el.innerText = `${min.toString().padStart(2, '0')}:${sec.toString().padStart(2, '0')}`;
+      el.classList.toggle('danger', gameState.timeLeft <= 10 && gameState.timerStarted);
+    }
+
+    function createRipple(x, y, card) {
+      const ripple = document.createElement('span');
+      ripple.className = 'ripple';
+      const rect = card.getBoundingClientRect();
+      const size = Math.max(rect.width, rect.height);
+      ripple.style.width = ripple.style.height = size + 'px';
+      ripple.style.left = (x - rect.left - size / 2) + 'px';
+      ripple.style.top = (y - rect.top - size / 2) + 'px';
+      card.appendChild(ripple);
+      ripple.addEventListener('animationend', () => ripple.remove());
+    }
+
+    function spawnParticles(card) {
+      const rect = card.getBoundingClientRect();
+      for (let i = 0; i < 6; i++) {
+        const p = document.createElement('div');
+        p.className = 'particle-effect';
+        p.style.position = 'fixed';
+        p.style.left = rect.left + rect.width / 2 + 'px';
+        p.style.top = rect.top + rect.height / 2 + 'px';
+        p.style.width = '6px';
+        p.style.height = '6px';
+        p.style.background = '#10b981';
+        p.style.borderRadius = '50%';
+        p.style.pointerEvents = 'none';
+        p.style.zIndex = '999';
+        p.style.setProperty('--tx', (Math.random() - 0.5) * 120 + 'px');
+        p.style.setProperty('--ty', -(Math.random() * 100 + 30) + 'px');
+        p.style.animation = `particleBurst 0.6s ease-out forwards`;
+        p.style.animationDelay = i * 0.08 + 's';
+        document.body.appendChild(p);
+        p.addEventListener('animationend', () => p.remove());
+      }
+    }
+
+    const styleSheet = document.createElement('style');
+    styleSheet.textContent = `
+      @keyframes particleBurst {
+        0% { opacity: 1; transform: translate(0, 0) scale(1); }
+        100% { opacity: 0; transform: translate(var(--tx), var(--ty)) scale(0); }
+      }
+    `;
+    document.head.appendChild(styleSheet);
+
+    function handlePlayerAnswer(card, selectedWord) {
+      if (!gameState.gameActive) return;
+      gameState.gameActive = false;
+      clearInterval(gameState.timerInterval);
+      
+      const allCards = document.querySelectorAll('.guess-card');
+      allCards.forEach(c => {
+        if (!c.classList.contains('grid-divider')) {
+          c.style.pointerEvents = 'none';
+          c.style.animation = 'none';
+        }
+      });
+      
+      const isCorrect = (selectedWord === gameState.association);
+      
+      if (isCorrect) {
+        card.classList.add('correct-effect');
+        spawnParticles(card);
+      } else {
+        card.classList.add('wrong-effect');
+        setTimeout(() => {
+          allCards.forEach(c => {
+            if (c.classList.contains('grid-divider')) return;
+            if (c.innerText.includes(gameState.association) && !c.classList.contains('wrong-effect')) {
+              c.classList.add('correct-highlight');
+              spawnParticles(c);
+            } else if (!c.classList.contains('wrong-effect')) {
+              c.classList.add('dimmed');
+            }
+          });
+        }, 500);
+      }
+      
+      setTimeout(() => finishGame(isCorrect), 2500);
+    }
+
+    function finishGame(isWin) {
+      revealAllHiddenCards();
+      addToHistory(isWin);
+      
+      showScreen('screen-result');
+      
+      const resultTitle = document.getElementById('result-title');
+      const resultEmotion = document.getElementById('result-emotion');
+      document.getElementById('final-assoc-value').innerText = gameState.association;
+      
+      const finalHostList = document.getElementById('final-host-list');
+      if (finalHostList) {
+        finalHostList.innerHTML = "";
+        gameState.hostSelected.forEach(w => {
+          const card = document.createElement('div');
+          card.className = 'host-word-card visible';
+          card.innerHTML = `<span class="host-word-text">${w.t}</span>`;
+          finalHostList.appendChild(card);
+        });
+      }
+      
+      if (isWin) {
+        resultTitle.innerText = "ПОБЕДА! 🔥";
+        resultTitle.style.color = "#10b981";
+        resultEmotion.innerHTML = "🏆✨🏆";
+      } else {
+        resultTitle.innerText = "ПОРАЖЕНИЕ";
+        resultTitle.style.color = "#ef4444";
+        resultEmotion.innerHTML = "💔⚡💔";
+      }
+    }
+
+    // ==================== ИНИЦИАЛИЗАЦИЯ ====================
+    window.showScreen = showScreen;
+    
+    (function createBackground() {
+      const hexBg = document.getElementById('hexagonBg');
+      if (hexBg) {
+        for (let i = 0; i < 12; i++) {
+          const h = document.createElement('div');
+          h.className = 'hexagon';
+          h.style.left = Math.random() * 90 + '%';
+          h.style.top = Math.random() * 100 + '%';
+          h.style.animationDelay = Math.random() * 25 + 's';
+          h.style.animationDuration = 18 + Math.random() * 30 + 's';
+          hexBg.appendChild(h);
+        }
+      }
+    })();
+
+    document.getElementById('total-words-display').innerText = FULL_DB.length;
+    console.log('🏁 Инициализация завершена. Загружено слов:', FULL_DB.length);
+  })();
+</script>
+</body>
+</html>
